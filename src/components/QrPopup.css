@@ -1,0 +1,53 @@
+.qr-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.qr-box {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px #d8b6ff;
+  text-align: center;
+}
+
+.qr-title {
+  font-size: 28px;
+  color: #c27cff;
+  font-weight: bold;
+}
+
+.qr-image {
+  width: 250px;
+  margin: 20px auto;
+  border: 4px solid #d8b6ff;
+  border-radius: 10px;
+}
+
+.qr-text {
+  font-size: 20px;
+  color: #c27cff;
+  margin-top: 10px;
+  letter-spacing: 2px;
+}
+
+.qr-back-btn {
+  background: #d59cff;
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: 600;
+}

@@ -1,13 +1,347 @@
-body {
+/* src/index.css */
+
+* {
+  box-sizing: border-box;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  padding: 0;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  background: #fdfbff;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 260px;
+  background: linear-gradient(180deg, #f8e9ff 0%, #d086ff 100%);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 0 30px 30px 0;
+}
+
+.sidebar-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.profile-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffffff55;
+}
+
+.sidebar-welcome {
+  font-size: 12px;
+  color: #5c4b7d;
+}
+
+.sidebar-name {
+  font-weight: 600;
+  color: #2f2147;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar-item {
+  border: none;
+  outline: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+  color: #3f2b67;
+  font-size: 14px;
+}
+
+.sidebar-item svg {
+  font-size: 18px;
+}
+
+.sidebar-item.active {
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(94, 48, 150, 0.25);
+}
+
+.sidebar-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-link {
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: 13px;
+  color: #3f2b67;
+  cursor: pointer;
+}
+
+/* Main Content */
+
+.main-content {
+  flex: 1;
+  padding: 20px 40px 32px;
+}
+
+/* Top bar */
+
+.topbar {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px 24px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.topbar-greeting {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.topbar-subtitle {
+  font-size: 12px;
+  color: #888;
+}
+
+.topbar-info {
+  display: flex;
+  gap: 24px;
+  margin-left: auto;
+}
+
+.topbar-info-block p {
+  font-size: 11px;
+  color: #888;
+}
+
+.topbar-info-block span {
+  font-size: 12px;
+  font-weight: 500;
+  color: #333;
+}
+
+.topbar-image {
+  width: 90px;
+  height: 60px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #ffb36c, #ff6c6c);
+}
+
+/* Payment area */
+
+.payment-container {
+  margin-top: 12px;
+}
+
+.payment-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 32px 40px;
+  display: flex;
+  gap: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+}
+
+.payment-left {
+  flex: 2;
+}
+
+.payment-right {
+  flex: 1.1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Payment form */
+
+.payment-form {
+  max-width: 520px;
+}
+
+.payment-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #b05cff;
+  text-align: left;
+}
+
+.payment-form label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.payment-form input,
+.payment-form textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  border: 1.5px solid #e0b5ff;
+  outline: none;
+  font-size: 13px;
+}
+
+.payment-form input::placeholder,
+.payment-form textarea::placeholder {
+  color: #c3a9ff;
+}
+
+.payment-form input:focus,
+.payment-form textarea:focus {
+  border-color: #b05cff;
+}
+
+.payment-form textarea {
+  resize: vertical;
+}
+
+.payment-wallets {
+  margin: 18px 0;
+  display: flex;
+  gap: 20px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #b05cff;
+}
+
+.pay-button {
+  width: 140px;
+  padding: 10px 0;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #fbb1ff, #c070ff);
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 14px rgba(190, 86, 255, 0.35);
+}
+
+/* Fake credit cards */
+
+.fake-card {
+  width: 240px;
+  height: 150px;
+  border-radius: 18px;
+  position: absolute;
+}
+
+.back-card {
+  background: #1b4859;
+  transform: translate(-30px, 30px) rotate(-8deg);
+}
+
+.front-card {
+  background: linear-gradient(135deg, #ffb15a, #ff7a2f);
+  transform: rotate(8deg);
+  padding: 18px 18px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.25);
+}
+
+.fake-card-chip {
+  align-self: flex-start;
+  font-size: 18px;
+}
+
+.fake-card-number {
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.fake-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  font-size: 11px;
+}
+
+.fake-card-label {
+  font-size: 9px;
+  opacity: 0.8;
+}
+
+.fake-card-name {
+  font-weight: 600;
+}
+
+.fake-card-bank {
+  text-align: right;
+  font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .payment-card {
+    flex-direction: column;
+  }
+  .payment-right {
+    order: -1;
+    height: 220px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 0 0 24px 24px;
+    padding: 16px;
+  }
+  .sidebar-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .sidebar-bottom {
+    display: none;
+  }
+  .main-content {
+    padding: 16px;
+  }
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .topbar-info {
+    margin-left: 0;
+  }
 }

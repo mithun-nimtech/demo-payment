@@ -1,0 +1,66 @@
+.payment-wrapper {
+  width: 100%;
+  padding: 20px;
+}
+
+.payment-title {
+  text-align: center;
+  color: #c16bfc;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.payment-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  border: 2px solid #e7c8ff;
+  border-radius: 15px;
+  background: #fff;
+  gap: 40px;
+}
+
+.left-side {
+  width: 55%;
+}
+
+.right-side {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.amount-box {
+  background: #d59cff;
+  padding: 30px 20px;
+  border-radius: 25px;
+  color: white;
+}
+
+.amount-box h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.amount-box .rupee {
+  font-size: 55px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .payment-container {
+    flex-direction: column;
+  }
+
+  .left-side, .right-side {
+    width: 100%;
+  }
+
+  .amount-box {
+    text-align: center;
+  }
+}

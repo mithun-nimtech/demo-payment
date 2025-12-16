@@ -1,0 +1,53 @@
+.payment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px; /* Reduced spacing */
+  width: 100%;
+}
+
+.payment-form label {
+  margin-bottom: 2px; /* Very small gap */
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+.payment-form input,
+.payment-form textarea {
+  border: 2px solid #d8b6ff;
+  padding: 8px; /* Reduced padding */
+  border-radius: 6px;
+  outline: none;
+  width: 90%;
+  font-size: 14px;
+}
+
+.payment-form textarea {
+  height: 90px;
+  resize: none;
+}
+
+.wallets {
+  display: flex;
+  gap: 25px;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #bb77ff;
+}
+
+.pay-btn {
+  margin-top: 12px;
+  width: 180px;
+  padding: 12px;
+  border-radius: 40px;
+  background: #d59cff;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pay-btn:hover {
+  background: #c47aff;
+}

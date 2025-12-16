@@ -1,0 +1,19 @@
+.topbar {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 6px 18px rgba(150, 80, 255, 0.25);
+}
+
+.topbar p {
+  font-size: 13px;
+  color: gray;
+}
+
+.info span {
+  margin-left: 15px;
+  font-size: 13px;
+}
